@@ -16,7 +16,7 @@ export default function App() {
     formData.append("lang", lang);
 
     try {
-      const res = await axios.post("http://localhost:5000/upload", formData, {
+      const res = await axios.post("https://multi-lingual-ocr-app-1.onrender.com/upload", formData, {
         headers: { "Content-Type": "multipart/form-data" },
       });
       setText(res.data.text);

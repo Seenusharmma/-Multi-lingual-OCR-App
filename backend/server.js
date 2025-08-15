@@ -5,8 +5,10 @@ const mongoose = require('mongoose');
 const cors = require('cors');
 const path = require('path');
 
+app.use(cors({
+  origin: 'https://multi-lingual-ocr-app-lox1.vercel.app/'
+}));
 const app = express();
-app.use(cors());
 app.use(express.json());
 
 // MongoDB connection
